@@ -1,0 +1,1652 @@
+{
+  "version": "2026.2-full",
+  "entries": [
+    {
+      "termId": "pmbok",
+      "term": "PMBOK®",
+      "category": "marco",
+      "tier1Full": "Project Management Body of Knowledge: guía estándar del PMI que reúne principios, dominios y procesos de dirección de proyectos",
+      "tier2Short": "cuerpo de conocimientos en gestión de proyectos",
+      "tier3Whisper": "guía PMI",
+      "neutralTranslation": "Cuerpo de Conocimientos de Dirección de Proyectos"
+    },
+    {
+      "termId": "pmi",
+      "term": "PMI",
+      "category": "marco",
+      "tier1Full": "Project Management Institute: organización internacional que publica la guía PMBOK® y la certificación PMP®",
+      "tier2Short": "Instituto de Dirección de Proyectos",
+      "tier3Whisper": "instituto emisor",
+      "neutralTranslation": "Instituto de Dirección de Proyectos"
+    },
+    {
+      "termId": "pmp",
+      "term": "PMP®",
+      "category": "rol",
+      "tier1Full": "Project Management Professional: certificación internacional del PMI para profesionales en dirección de proyectos",
+      "tier2Short": "profesional certificado en proyectos",
+      "tier3Whisper": "certificación",
+      "neutralTranslation": "Profesional en Dirección de Proyectos"
+    },
+    {
+      "termId": "erp",
+      "term": "ERP",
+      "category": "sigla",
+      "tier1Full": "Enterprise Resource Planning: sistema integrado de software que centraliza finanzas, nómina, compras y recursos humanos",
+      "tier2Short": "sistema empresarial integrado",
+      "tier3Whisper": "sistema central",
+      "neutralTranslation": "Planificación de Recursos Empresariales"
+    },
+    {
+      "termId": "golive",
+      "term": "Go-live",
+      "category": "concepto",
+      "tier1Full": "puesta en producción: momento en que el software nuevo reemplaza al anterior y empieza a atender usuarios reales",
+      "tier2Short": "puesta en producción real",
+      "tier3Whisper": "salida a vivo",
+      "neutralTranslation": "Puesta en producción"
+    },
+    {
+      "termId": "sponsor",
+      "term": "Sponsor",
+      "category": "rol",
+      "tier1Full": "patrocinador ejecutivo: persona o rol con autoridad que financia el proyecto, aprueba decisiones clave y defiende su valor",
+      "tier2Short": "patrocinador que financia y respalda",
+      "tier3Whisper": "patrocinador",
+      "neutralTranslation": "Patrocinador"
+    },
+    {
+      "termId": "output",
+      "term": "Output",
+      "category": "concepto",
+      "tier1Full": "entregable o producto tangible que genera el proyecto, por ejemplo un sistema instalado o un módulo funcionando",
+      "tier2Short": "entregable producido",
+      "tier3Whisper": "entregable",
+      "neutralTranslation": "Producto o entregable generado"
+    },
+    {
+      "termId": "outcome",
+      "term": "Outcome",
+      "category": "concepto",
+      "tier1Full": "resultado observable: cambio real en la forma de trabajar o en el comportamiento de los usuarios tras usar el entregable",
+      "tier2Short": "cambio observable en la práctica",
+      "tier3Whisper": "resultado real",
+      "neutralTranslation": "Resultado o cambio observable"
+    },
+    {
+      "termId": "benefit",
+      "term": "Benefit",
+      "category": "concepto",
+      "tier1Full": "beneficio: ganancia positiva y medible obtenida por la organización o los interesados gracias al outcome",
+      "tier2Short": "ganancia positiva medible",
+      "tier3Whisper": "ganancia",
+      "neutralTranslation": "Beneficio"
+    },
+    {
+      "termId": "disbenefit",
+      "term": "Disbenefit",
+      "category": "concepto",
+      "tier1Full": "desbeneficio: consecuencia negativa percibida por uno o más interesados como efecto colateral del proyecto",
+      "tier2Short": "efecto colateral negativo",
+      "tier3Whisper": "costo negativo",
+      "neutralTranslation": "Desbeneficio o efecto negativo"
+    },
+    {
+      "termId": "value",
+      "term": "Value",
+      "category": "concepto",
+      "tier1Full": "valor neto percibido: balance entre beneficios obtenidos, costos y desbeneficios desde la perspectiva de cada interesado",
+      "tier2Short": "beneficio neto percibido",
+      "tier3Whisper": "valor neto",
+      "neutralTranslation": "Valor"
+    },
+    {
+      "termId": "mvp",
+      "term": "MVP",
+      "category": "sigla",
+      "tier1Full": "Minimum Viable Product: versión mínima funcional de un producto capaz de operar y validar valor real temprano",
+      "tier2Short": "producto mínimo viable",
+      "tier3Whisper": "versión mínima",
+      "neutralTranslation": "Producto Mínimo Viable"
+    },
+    {
+      "termId": "roi",
+      "term": "ROI",
+      "category": "metrica",
+      "tier1Full": "Return on Investment: indicador financiero que mide cuánto retorno económico genera una inversión frente a su costo",
+      "tier2Short": "retorno sobre la inversión",
+      "tier3Whisper": "retorno financiero",
+      "neutralTranslation": "Retorno sobre la Inversión"
+    },
+    {
+      "termId": "sase",
+      "term": "SASE",
+      "category": "sigla",
+      "tier1Full": "Secure Access Service Edge: arquitectura de ciberseguridad y redes en la nube para accesos remotos seguros",
+      "tier2Short": "seguridad de acceso en nube",
+      "tier3Whisper": "red segura",
+      "neutralTranslation": "Borde de Servicio de Acceso Seguro"
+    },
+    {
+      "termId": "standalone",
+      "term": "Stand-alone",
+      "category": "concepto",
+      "tier1Full": "proyecto independiente: iniciativa que se gestiona de forma autónoma sin formar parte de un programa mayor",
+      "tier2Short": "iniciativa independiente",
+      "tier3Whisper": "independiente",
+      "neutralTranslation": "Autónomo o independiente"
+    },
+    {
+      "termId": "tailoring",
+      "term": "Tailoring",
+      "category": "concepto",
+      "tier1Full": "adaptación deliberada: ajustar procesos, herramientas y artefactos del marco al contexto real del proyecto y su organización",
+      "tier2Short": "adaptación al contexto",
+      "tier3Whisper": "adaptación",
+      "neutralTranslation": "Adaptación"
+    },
+    {
+      "termId": "focus_areas",
+      "term": "Focus Areas",
+      "category": "marco",
+      "tier1Full": "áreas de enfoque en PMBOK® 8: 5 agrupaciones prácticas no secuenciales de actividades",
+      "tier2Short": "5 áreas prácticas de enfoque",
+      "tier3Whisper": "áreas de enfoque",
+      "neutralTranslation": "Áreas de Enfoque"
+    },
+    {
+      "termId": "performance_domains",
+      "term": "Performance Domains",
+      "category": "marco",
+      "tier1Full": "dominios de desempeño: 7 grupos temáticos en PMBOK® 8 donde se organiza el trabajo y los 40 procesos del proyecto",
+      "tier2Short": "dominios de desempeño",
+      "tier3Whisper": "dominios",
+      "neutralTranslation": "Dominios de Desempeño"
+    },
+    {
+      "termId": "process_groups",
+      "term": "Process Groups",
+      "category": "marco",
+      "tier1Full": "grupos de procesos: las 5 categorías clásicas de PMBOK® 6",
+      "tier2Short": "5 grupos de procesos clásicos",
+      "tier3Whisper": "grupos clásicos",
+      "neutralTranslation": "Grupos de Procesos"
+    },
+    {
+      "termId": "initiating",
+      "term": "Initiating",
+      "category": "marco",
+      "tier1Full": "área de enfoque de iniciación: actividades para autorizar el proyecto o fase y alinear expectativas iniciales",
+      "tier2Short": "autorizar y alinear",
+      "tier3Whisper": "iniciación",
+      "neutralTranslation": "Iniciación"
+    },
+    {
+      "termId": "planning",
+      "term": "Planning",
+      "category": "marco",
+      "tier1Full": "área de enfoque de planificación: actividades para definir alcance, ruta, presupuesto, riesgos y forma de entrega",
+      "tier2Short": "organizar el camino",
+      "tier3Whisper": "planificación",
+      "neutralTranslation": "Planificación"
+    },
+    {
+      "termId": "executing",
+      "term": "Executing",
+      "category": "marco",
+      "tier1Full": "área de enfoque de ejecución: realizar el trabajo planificado y coordinar personas y recursos para producir entregables",
+      "tier2Short": "realizar el trabajo",
+      "tier3Whisper": "ejecución",
+      "neutralTranslation": "Ejecución"
+    },
+    {
+      "termId": "monitoring_controlling",
+      "term": "Monitoring & Controlling",
+      "category": "marco",
+      "tier1Full": "área de enfoque de monitoreo y control: medir avance, comparar contra lo previsto, decidir cambios y ajustar el rumbo",
+      "tier2Short": "comparar, decidir y ajustar",
+      "tier3Whisper": "control",
+      "neutralTranslation": "Monitoreo y Control"
+    },
+    {
+      "termId": "closing",
+      "term": "Closing",
+      "category": "marco",
+      "tier1Full": "área de enfoque de cierre: formalizar la aceptación del entregable, transferir a operaciones y documentar aprendizajes",
+      "tier2Short": "cerrar y transferir",
+      "tier3Whisper": "cierre",
+      "neutralTranslation": "Cierre"
+    },
+    {
+      "termId": "feedback",
+      "term": "Feedback",
+      "category": "concepto",
+      "tier1Full": "retroalimentación continua: información que regresa desde usuarios, métricas y operaciones para corregir o ajustar el rumbo",
+      "tier2Short": "retroalimentación de retorno",
+      "tier3Whisper": "retorno",
+      "neutralTranslation": "Retroalimentación"
+    },
+    {
+      "termId": "standard",
+      "term": "The Standard",
+      "category": "marco",
+      "tier1Full": "The Standard for Project Management: primera parte del libro PMBOK® 8 con fundamentos, sistema de valor, principios y ciclos",
+      "tier2Short": "marco rector normativo",
+      "tier3Whisper": "estándar",
+      "neutralTranslation": "El Estándar para la Dirección de Proyectos"
+    },
+    {
+      "termId": "guide",
+      "term": "The Guide",
+      "category": "marco",
+      "tier1Full": "A Guide to the PMBOK: segunda parte con la aplicación práctica de dominios, procesos, tailoring y técnicas",
+      "tier2Short": "guía práctica de aplicación",
+      "tier3Whisper": "guía práctica",
+      "neutralTranslation": "La Guía de Aplicación"
+    },
+    {
+      "termId": "inputs_outputs",
+      "term": "Inputs & Outputs",
+      "category": "marco",
+      "tier1Full": "entradas y salidas: documentos, artefactos o datos que alimentan un proceso y lo que ese proceso produce",
+      "tier2Short": "entradas y salidas de procesos",
+      "tier3Whisper": "artefactos",
+      "neutralTranslation": "Entradas y Salidas"
+    },
+    {
+      "termId": "tools_techniques",
+      "term": "Tools & Techniques",
+      "category": "marco",
+      "tier1Full": "herramientas y técnicas: métodos prácticos para analizar información, tomar decisiones y comunicar en el proyecto",
+      "tier2Short": "herramientas y técnicas prácticas",
+      "tier3Whisper": "técnicas",
+      "neutralTranslation": "Herramientas y Técnicas"
+    },
+    {
+      "termId": "public_interest_report",
+      "term": "Public Interest Report",
+      "category": "concepto",
+      "tier1Full": "informe de auditoría de interés público emitido en Reino Unido cuando una entidad municipal sufre fallas graves",
+      "tier2Short": "informe oficial de auditoría pública",
+      "tier3Whisper": "informe público",
+      "neutralTranslation": "Informe de Interés Público"
+    },
+    {
+      "termId": "evm",
+      "term": "EVM",
+      "category": "sigla",
+      "tier1Full": "Earned Value Management: técnica que integra alcance, cronograma y costo para medir objetivamente el desempeño real",
+      "tier2Short": "gestión del valor ganado",
+      "tier3Whisper": "valor ganado",
+      "neutralTranslation": "Gestión del Valor Ganado"
+    },
+    {
+      "termId": "pv",
+      "term": "PV",
+      "category": "metrica",
+      "tier1Full": "Planned Value: valor presupuestado del trabajo que debía haberse completado hasta la fecha de corte",
+      "tier2Short": "valor planificado",
+      "tier3Whisper": "planificado",
+      "neutralTranslation": "Valor Planificado"
+    },
+    {
+      "termId": "ev",
+      "term": "EV",
+      "category": "metrica",
+      "tier1Full": "Earned Value: valor presupuestado del trabajo que realmente se completó hasta la fecha de corte",
+      "tier2Short": "valor ganado real",
+      "tier3Whisper": "ganado",
+      "neutralTranslation": "Valor Ganado"
+    },
+    {
+      "termId": "ac",
+      "term": "AC",
+      "category": "metrica",
+      "tier1Full": "Actual Cost: costo real incurrido y registrado para ejecutar el trabajo completado",
+      "tier2Short": "costo real gastado",
+      "tier3Whisper": "costo real",
+      "neutralTranslation": "Costo Real"
+    },
+    {
+      "termId": "cpi",
+      "term": "CPI",
+      "category": "metrica",
+      "tier1Full": "Cost Performance Index: índice de desempeño del costo (EV dividido entre AC); menor a 1 indica sobrecosto",
+      "tier2Short": "índice de eficiencia en costos",
+      "tier3Whisper": "eficiencia costo",
+      "neutralTranslation": "Índice de Desempeño del Costo"
+    },
+    {
+      "termId": "spi",
+      "term": "SPI",
+      "category": "metrica",
+      "tier1Full": "Schedule Performance Index: índice de desempeño del cronograma (EV dividido entre PV); menor a 1 indica atraso",
+      "tier2Short": "índice de eficiencia en tiempo",
+      "tier3Whisper": "eficiencia tiempo",
+      "neutralTranslation": "Índice de Desempeño del Cronograma"
+    },
+    {
+      "termId": "eac",
+      "term": "EAC",
+      "category": "metrica",
+      "tier1Full": "Estimate at Completion: pronóstico del costo total del proyecto al finalizar según el desempeño actual",
+      "tier2Short": "estimación de costo al concluir",
+      "tier3Whisper": "costo final estimado",
+      "neutralTranslation": "Estimación a la Conclusión"
+    },
+    {
+      "termId": "mindset",
+      "term": "Mindset",
+      "category": "concepto",
+      "tier1Full": "mentalidad de trabajo: forma en que el equipo piensa, decide y colabora más allá de llenar plantillas",
+      "tier2Short": "mentalidad y criterio de actuación",
+      "tier3Whisper": "mentalidad",
+      "neutralTranslation": "Mentalidad"
+    },
+    {
+      "termId": "accountability",
+      "term": "Accountability",
+      "category": "concepto",
+      "tier1Full": "responsabilidad rendida: responder personalmente por las decisiones y sus consecuencias sin evadir culpas",
+      "tier2Short": "rendición directa de cuentas",
+      "tier3Whisper": "responsabilidad final",
+      "neutralTranslation": "Responsabilidad y rendición de cuentas"
+    },
+    {
+      "termId": "psychological_safety",
+      "term": "Psychological Safety",
+      "category": "concepto",
+      "tier1Full": "seguridad psicológica: clima de confianza donde cualquier integrante puede reportar riesgos o errores sin miedo a represalias",
+      "tier2Short": "clima seguro para reportar riesgos",
+      "tier3Whisper": "confianza abierta",
+      "neutralTranslation": "Seguridad psicológica"
+    },
+    {
+      "termId": "guardrails",
+      "term": "Guardrails",
+      "category": "concepto",
+      "tier1Full": "barandas o límites de seguridad: reglas claras de presupuesto, seguridad o calidad dentro de las cuales el equipo decide con autonomía",
+      "tier2Short": "límites claros de autonomía",
+      "tier3Whisper": "límites seguros",
+      "neutralTranslation": "Límites de resguardo"
+    },
+    {
+      "termId": "team_agreement",
+      "term": "Team Agreement",
+      "category": "concepto",
+      "tier1Full": "acuerdo de equipo: pacto explícito de convivencia, horarios, canales de comunicación y reglas de decisión",
+      "tier2Short": "acuerdo operativo del equipo",
+      "tier3Whisper": "acuerdo de equipo",
+      "neutralTranslation": "Acuerdo de Equipo"
+    },
+    {
+      "termId": "eef",
+      "term": "EEFs",
+      "category": "sigla",
+      "tier1Full": "Enterprise Environmental Factors: condiciones internas o externas fuera del control directo del equipo que influyen o restringen el proyecto",
+      "tier2Short": "factores ambientales de la empresa",
+      "tier3Whisper": "entorno condicionante",
+      "neutralTranslation": "Factores Ambientales de la Empresa"
+    },
+    {
+      "termId": "opa",
+      "term": "OPAs",
+      "category": "sigla",
+      "tier1Full": "Organizational Process Assets: plantillas, políticas, estándares y repositorios históricos propios de la organización",
+      "tier2Short": "activos de procesos organizacionales",
+      "tier3Whisper": "activos y plantillas",
+      "neutralTranslation": "Activos de los Procesos de la Organización"
+    },
+    {
+      "termId": "oversight",
+      "term": "Oversight",
+      "category": "concepto",
+      "tier1Full": "supervisión estratégica: seguimiento ejercido por la gobernanza para asegurar alineamiento, control y soporte",
+      "tier2Short": "supervisión de gobierno",
+      "tier3Whisper": "supervisión",
+      "neutralTranslation": "Supervisión"
+    },
+    {
+      "termId": "decision_rights",
+      "term": "Decision Rights",
+      "category": "concepto",
+      "tier1Full": "derechos de decisión: definición explícita de quién puede aprobar alcance, presupuesto, cambios o lanzamientos",
+      "tier2Short": "autoridad para decidir cada tema",
+      "tier3Whisper": "derechos de decisión",
+      "neutralTranslation": "Derechos de decisión"
+    },
+    {
+      "termId": "power_skills",
+      "term": "Power Skills",
+      "category": "concepto",
+      "tier1Full": "habilidades de liderazgo interpersonal: comunicación, negociación, pensamiento sistémico e influencia sin autoridad formal",
+      "tier2Short": "habilidades interpersonales clave",
+      "tier3Whisper": "habilidades clave",
+      "neutralTranslation": "Habilidades de poder o interpersonales"
+    },
+    {
+      "termId": "product_owner",
+      "term": "Product Owner",
+      "category": "rol",
+      "tier1Full": "dueño del producto: rol encargado de maximizar el valor del producto y priorizar qué se construye primero",
+      "tier2Short": "responsable del valor y prioridad",
+      "tier3Whisper": "dueño del producto",
+      "neutralTranslation": "Dueño del Producto"
+    },
+    {
+      "termId": "phase_gate",
+      "term": "Phase Gate",
+      "category": "concepto",
+      "tier1Full": "compuerta de fase: punto de revisión al terminar una etapa para decidir si continuar, corregir o cancelar la inversión",
+      "tier2Short": "punto de decisión entre fases",
+      "tier3Whisper": "compuerta",
+      "neutralTranslation": "Compuerta de fase"
+    },
+    {
+      "termId": "predictive",
+      "term": "Predictive",
+      "category": "marco",
+      "tier1Full": "enfoque predictivo: define alcance, tiempo y costo con anticipación cuando los requisitos son estables y conocidos",
+      "tier2Short": "planificación anticipada detallada",
+      "tier3Whisper": "predictivo",
+      "neutralTranslation": "Predictivo"
+    },
+    {
+      "termId": "adaptive",
+      "term": "Adaptive",
+      "category": "marco",
+      "tier1Full": "enfoque adaptativo: entrega en iteraciones cortas para aprender del usuario y ajustar el producto ante alta incertidumbre",
+      "tier2Short": "entrega iterativa basada en aprendizaje",
+      "tier3Whisper": "adaptativo",
+      "neutralTranslation": "Adaptativo"
+    },
+    {
+      "termId": "hybrid",
+      "term": "Hybrid",
+      "category": "marco",
+      "tier1Full": "enfoque híbrido: combinación deliberada de prácticas predictivas y adaptativas según la naturaleza de cada componente",
+      "tier2Short": "combinación deliberada de enfoques",
+      "tier3Whisper": "híbrido",
+      "neutralTranslation": "Híbrido"
+    },
+    {
+      "termId": "delivery_cadence",
+      "term": "Delivery Cadence",
+      "category": "concepto",
+      "tier1Full": "cadencia de entrega: frecuencia y ritmo con que el proyecto entrega incrementos al cliente",
+      "tier2Short": "frecuencia de entregas de valor",
+      "tier3Whisper": "ritmo de entrega",
+      "neutralTranslation": "Cadencia de entrega"
+    },
+    {
+      "termId": "cutover",
+      "term": "Cutover",
+      "category": "concepto",
+      "tier1Full": "ventana de transición técnica: cambio planificado desde el sistema antiguo al sistema nuevo en producción",
+      "tier2Short": "transición al nuevo sistema",
+      "tier3Whisper": "corte técnico",
+      "neutralTranslation": "Corte o transición"
+    },
+    {
+      "termId": "suitability_filter",
+      "term": "Suitability Filter",
+      "category": "concepto",
+      "tier1Full": "filtro de idoneidad: evaluación estructurada de cultura, equipo y producto para elegir el enfoque más adecuado",
+      "tier2Short": "evaluación de ajuste de enfoque",
+      "tier3Whisper": "filtro de ajuste",
+      "neutralTranslation": "Filtro de idoneidad"
+    },
+    {
+      "termId": "progressive_elaboration",
+      "term": "Progressive Elaboration",
+      "category": "concepto",
+      "tier1Full": "elaboración progresiva: detallar el plan de forma continua a medida que aparece información más precisa",
+      "tier2Short": "refinamiento gradual del plan",
+      "tier3Whisper": "detalle gradual",
+      "neutralTranslation": "Elaboración progresiva"
+    },
+    {
+      "termId": "business_case",
+      "term": "Business Case",
+      "category": "marco",
+      "tier1Full": "caso de negocio: estudio económico y estratégico que justifica por qué vale la pena invertir en el proyecto",
+      "tier2Short": "justificación de inversión del proyecto",
+      "tier3Whisper": "caso de negocio",
+      "neutralTranslation": "Caso de Negocio"
+    },
+    {
+      "termId": "project_charter",
+      "term": "Project Charter",
+      "category": "marco",
+      "tier1Full": "acta de constitución: documento que autoriza formalmente el proyecto y otorga autoridad al gestor",
+      "tier2Short": "acta que autoriza el proyecto",
+      "tier3Whisper": "acta constitutiva",
+      "neutralTranslation": "Acta de Constitución del Proyecto"
+    },
+    {
+      "termId": "stakeholder",
+      "term": "Stakeholder",
+      "category": "rol",
+      "tier1Full": "interesado: persona, grupo u organización que puede afectar, verse afectada o percibirse afectada por el proyecto",
+      "tier2Short": "actor o interesado en el proyecto",
+      "tier3Whisper": "interesado",
+      "neutralTranslation": "Interesado"
+    },
+    {
+      "termId": "stakeholder_register",
+      "term": "Stakeholder Register",
+      "category": "marco",
+      "tier1Full": "registro de interesados: artefacto vivo que documenta rol, poder, interés, expectativas y estrategia de cada actor",
+      "tier2Short": "registro clasificado de interesados",
+      "tier3Whisper": "registro de actores",
+      "neutralTranslation": "Registro de Interesados"
+    },
+    {
+      "termId": "salience_model",
+      "term": "Salience Model",
+      "category": "marco",
+      "tier1Full": "modelo de prominencia: clasifica interesados combinando tres atributos simultáneos: poder, legitimidad y urgencia",
+      "tier2Short": "clasificación por poder, legitimidad y urgencia",
+      "tier3Whisper": "prominencia",
+      "neutralTranslation": "Modelo de Saliencia o Prominencia"
+    },
+    {
+      "termId": "steering_committee",
+      "term": "Steering Committee",
+      "category": "rol",
+      "tier1Full": "comité directivo: órgano ejecutivo de gobernanza que resuelve escalamientos y aprueba decisiones estratégicas",
+      "tier2Short": "comité directivo de decisiones",
+      "tier3Whisper": "comité directivo",
+      "neutralTranslation": "Comité Directivo"
+    },
+    {
+      "termId": "benefits_plan",
+      "term": "Benefits Management Plan",
+      "category": "marco",
+      "tier1Full": "plan de gestión de beneficios: documento que define cómo, cuándo y quién medirá los beneficios después de la entrega",
+      "tier2Short": "plan de medición de beneficios",
+      "tier3Whisper": "plan de beneficios",
+      "neutralTranslation": "Plan de Gestión de Beneficios"
+    },
+    {
+      "termId": "scope_statement",
+      "term": "Scope Statement",
+      "category": "marco",
+      "tier1Full": "enunciado del alcance: descripción acordada de entregables, criterios de aceptación y exclusiones explícitas",
+      "tier2Short": "enunciado con inclusiones y exclusiones",
+      "tier3Whisper": "enunciado de alcance",
+      "neutralTranslation": "Enunciado del Alcance"
+    },
+    {
+      "termId": "wbs",
+      "term": "WBS",
+      "category": "sigla",
+      "tier1Full": "Work Breakdown Structure o EDT: descomposición jerárquica orientada a entregables de todo el trabajo del proyecto",
+      "tier2Short": "estructura de desglose del trabajo",
+      "tier3Whisper": "EDT",
+      "neutralTranslation": "Estructura de Desglose del Trabajo"
+    },
+    {
+      "termId": "vbs",
+      "term": "VBS",
+      "category": "sigla",
+      "tier1Full": "Value Breakdown Structure: descomposición del proyecto enfocada en qué entregables protegen o generan mayor valor",
+      "tier2Short": "estructura de desglose de valor",
+      "tier3Whisper": "EDV",
+      "neutralTranslation": "Estructura de Desglose de Valor"
+    },
+    {
+      "termId": "product_backlog",
+      "term": "Product Backlog",
+      "category": "marco",
+      "tier1Full": "lista priorizada de producto: inventario vivo y ordenado por valor de todo lo que podría necesitar el producto",
+      "tier2Short": "lista priorizada de requerimientos",
+      "tier3Whisper": "backlog",
+      "neutralTranslation": "Lista de Producto"
+    },
+    {
+      "termId": "user_story",
+      "term": "User Story",
+      "category": "concepto",
+      "tier1Full": "historia de usuario: descripción breve de una capacidad desde la perspectiva del usuario y su beneficio buscado",
+      "tier2Short": "requisito centrado en usuario y valor",
+      "tier3Whisper": "historia",
+      "neutralTranslation": "Historia de Usuario"
+    },
+    {
+      "termId": "invest",
+      "term": "INVEST",
+      "category": "sigla",
+      "tier1Full": "Independent, Negotiable, Valuable, Estimable, Small, Testable: criterios de calidad para redactar buenas historias de usuario",
+      "tier2Short": "criterios de calidad de historias",
+      "tier3Whisper": "criterios INVEST",
+      "neutralTranslation": "Independiente, Negociable, Valiosa, Estimable, Pequeña, Comprobable"
+    },
+    {
+      "termId": "acceptance_criteria",
+      "term": "Acceptance Criteria",
+      "category": "concepto",
+      "tier1Full": "criterios de aceptación: condiciones verificables que un entregable o historia debe cumplir para ser aceptado",
+      "tier2Short": "condiciones objetivas de aceptación",
+      "tier3Whisper": "criterios de aceptación",
+      "neutralTranslation": "Criterios de Aceptación"
+    },
+    {
+      "termId": "dod",
+      "term": "DoD",
+      "category": "sigla",
+      "tier1Full": "Definition of Done: estándar interno compartido por el equipo para considerar cualquier incremento terminado con calidad",
+      "tier2Short": "definición de terminado del equipo",
+      "tier3Whisper": "definición terminado",
+      "neutralTranslation": "Definición de Terminado"
+    },
+    {
+      "termId": "rtm",
+      "term": "RTM",
+      "category": "sigla",
+      "tier1Full": "Requirements Traceability Matrix: tabla que vincula cada requisito desde su origen de negocio hasta su prueba y entrega",
+      "tier2Short": "matriz de trazabilidad de requisitos",
+      "tier3Whisper": "matriz trazabilidad",
+      "neutralTranslation": "Matriz de Trazabilidad de Requisitos"
+    },
+    {
+      "termId": "moscow",
+      "term": "MoSCoW",
+      "category": "sigla",
+      "tier1Full": "Must have, Should have, Could have, Won't have: técnica para priorizar requisitos según criticidad",
+      "tier2Short": "priorización en cuatro niveles",
+      "tier3Whisper": "priorización MoSCoW",
+      "neutralTranslation": "Debe, Debería, Podría, No se hará"
+    },
+    {
+      "termId": "nfr",
+      "term": "NFR",
+      "category": "sigla",
+      "tier1Full": "Non-Functional Requirement: requisitos de seguridad, rendimiento, disponibilidad, usabilidad y cumplimiento del sistema",
+      "tier2Short": "requisitos de calidad y seguridad",
+      "tier3Whisper": "no funcionales",
+      "neutralTranslation": "Requisitos No Funcionales"
+    },
+    {
+      "termId": "jad",
+      "term": "JAD",
+      "category": "sigla",
+      "tier1Full": "Joint Application Development: talleres estructurados con usuarios y técnicos para definir requisitos y resolver conflictos",
+      "tier2Short": "talleres conjuntos de requisitos",
+      "tier3Whisper": "sesiones JAD",
+      "neutralTranslation": "Desarrollo Conjunto de Aplicaciones"
+    },
+    {
+      "termId": "scope_creep",
+      "term": "Scope Creep",
+      "category": "concepto",
+      "tier1Full": "corrupción del alcance: expansión no controlada ni aprobada del alcance sin ajustar tiempo, costo o recursos",
+      "tier2Short": "expansión no aprobada del alcance",
+      "tier3Whisper": "alcance descontrolado",
+      "neutralTranslation": "Corrupción del alcance"
+    },
+    {
+      "termId": "gold_plating",
+      "term": "Gold Plating",
+      "category": "concepto",
+      "tier1Full": "baño de oro: agregar funciones extra que nadie pidió ni aprobó, consumiendo tiempo y añadiendo riesgo",
+      "tier2Short": "añadir extras no solicitados",
+      "tier3Whisper": "extras no pedidos",
+      "neutralTranslation": "Adición no solicitada de extras"
+    },
+    {
+      "termId": "verification",
+      "term": "Verification",
+      "category": "concepto",
+      "tier1Full": "verificación: comprobar internamente que el producto cumple las especificaciones técnicas",
+      "tier2Short": "comprobar cumplimiento técnico",
+      "tier3Whisper": "verificación",
+      "neutralTranslation": "Verificación"
+    },
+    {
+      "termId": "validation",
+      "term": "Validation",
+      "category": "concepto",
+      "tier1Full": "validación: lograr la aceptación formal del cliente o usuario confirmando que el producto resuelve su necesidad",
+      "tier2Short": "aceptación formal del cliente",
+      "tier3Whisper": "validación",
+      "neutralTranslation": "Validación"
+    },
+    {
+      "termId": "pdm",
+      "term": "PDM",
+      "category": "sigla",
+      "tier1Full": "Precedence Diagramming Method: técnica de red que representa actividades en nodos y relaciones lógicas en flechas",
+      "tier2Short": "diagrama de precedencia de red",
+      "tier3Whisper": "red PDM",
+      "neutralTranslation": "Método de Diagramación por Precedencia"
+    },
+    {
+      "termId": "cpm",
+      "term": "CPM",
+      "category": "sigla",
+      "tier1Full": "Critical Path Method: método que calcula la secuencia de actividades con holgura cero que determina la duración mínima",
+      "tier2Short": "método de la ruta crítica",
+      "tier3Whisper": "ruta crítica",
+      "neutralTranslation": "Método de la Ruta Crítica"
+    },
+    {
+      "termId": "pert",
+      "term": "PERT",
+      "category": "sigla",
+      "tier1Full": "Program Evaluation and Review Technique: estimación de tres puntos ponderada entre optimista, más probable y pesimista",
+      "tier2Short": "estimación probabilística de tres puntos",
+      "tier3Whisper": "tres puntos",
+      "neutralTranslation": "Técnica de Evaluación y Revisión de Programas"
+    },
+    {
+      "termId": "float",
+      "term": "Total Float",
+      "category": "metrica",
+      "tier1Full": "holgura total: margen de tiempo que una actividad puede retrasarse sin atrasar la fecha final del proyecto",
+      "tier2Short": "margen sin atrasar fecha final",
+      "tier3Whisper": "holgura",
+      "neutralTranslation": "Holgura total"
+    },
+    {
+      "termId": "critical_path_drag",
+      "term": "Critical Path Drag",
+      "category": "metrica",
+      "tier1Full": "arrastre de ruta crítica: cantidad de tiempo que una actividad crítica añade a la duración total del proyecto",
+      "tier2Short": "tiempo que añade al total",
+      "tier3Whisper": "arrastre crítico",
+      "neutralTranslation": "Arrastre de la ruta crítica"
+    },
+    {
+      "termId": "crashing",
+      "term": "Crashing",
+      "category": "concepto",
+      "tier1Full": "intensificación del cronograma: asignar más recursos o costo a actividades críticas para acortar su duración",
+      "tier2Short": "acortar sumando costo o recursos",
+      "tier3Whisper": "intensificación",
+      "neutralTranslation": "Intensificación"
+    },
+    {
+      "termId": "fast_tracking",
+      "term": "Fast Tracking",
+      "category": "concepto",
+      "tier1Full": "ejecución rápida: ejecutar en paralelo fases o tareas originalmente secuenciales, aumentando el riesgo de retrabajo",
+      "tier2Short": "paralelizar tareas asumiendo riesgo",
+      "tier3Whisper": "paralelización",
+      "neutralTranslation": "Ejecución rápida en paralelo"
+    },
+    {
+      "termId": "resource_leveling",
+      "term": "Resource Leveling",
+      "category": "concepto",
+      "tier1Full": "nivelación de recursos: ajustar fechas de actividades para resolver sobrecargas de personal, pudiendo extender la ruta crítica",
+      "tier2Short": "ajustar fechas por límite de recursos",
+      "tier3Whisper": "nivelación",
+      "neutralTranslation": "Nivelación de recursos"
+    },
+    {
+      "termId": "resource_smoothing",
+      "term": "Resource Smoothing",
+      "category": "concepto",
+      "tier1Full": "estabilización de recursos: redistribuir trabajo usando solo la holgura disponible sin alterar la fecha final",
+      "tier2Short": "ajustar dentro de la holgura",
+      "tier3Whisper": "estabilización",
+      "neutralTranslation": "Estabilización de recursos"
+    },
+    {
+      "termId": "data_date",
+      "term": "Data Date",
+      "category": "metrica",
+      "tier1Full": "fecha de estado o corte: punto en el tiempo hasta el cual se registra el avance real del proyecto",
+      "tier2Short": "fecha de corte del avance",
+      "tier3Whisper": "fecha de corte",
+      "neutralTranslation": "Fecha de estado"
+    },
+    {
+      "termId": "obs",
+      "term": "OBS",
+      "category": "sigla",
+      "tier1Full": "Organizational Breakdown Structure: jerarquía de departamentos o equipos que muestra qué unidad responde por cada paquete",
+      "tier2Short": "estructura organizacional de áreas",
+      "tier3Whisper": "organigrama",
+      "neutralTranslation": "Estructura de Desglose Organizacional"
+    },
+    {
+      "termId": "ram",
+      "term": "RAM",
+      "category": "sigla",
+      "tier1Full": "Responsibility Assignment Matrix: tabla que cruza paquetes de trabajo con roles para aclarar responsabilidades",
+      "tier2Short": "matriz de asignación de responsabilidades",
+      "tier3Whisper": "matriz responsabilidades",
+      "neutralTranslation": "Matriz de Asignación de Responsabilidades"
+    },
+    {
+      "termId": "raci",
+      "term": "RACI",
+      "category": "sigla",
+      "tier1Full": "Responsible, Accountable, Consulted, Informed: matriz que define quién ejecuta, quién aprueba finalmente, a quién consultar e informar",
+      "tier2Short": "matriz de roles ejecutores y aprobadores",
+      "tier3Whisper": "roles RACI",
+      "neutralTranslation": "Responsable, Aprobador, Consultado, Informado"
+    },
+    {
+      "termId": "rbs_resource",
+      "term": "RBS",
+      "category": "sigla",
+      "tier1Full": "Resource o Risk Breakdown Structure: desglose jerárquico por categorías de recursos o fuentes de riesgo",
+      "tier2Short": "estructura de desglose categorizada",
+      "tier3Whisper": "desglose jerárquico",
+      "neutralTranslation": "Estructura de Desglose"
+    },
+    {
+      "termId": "story_points",
+      "term": "Story Points",
+      "category": "metrica",
+      "tier1Full": "puntos de historia: medida relativa de esfuerzo, complejidad e incertidumbre usada en equipos ágiles",
+      "tier2Short": "estimación relativa de esfuerzo",
+      "tier3Whisper": "puntos relativos",
+      "neutralTranslation": "Puntos de historia"
+    },
+    {
+      "termId": "velocity",
+      "term": "Velocity",
+      "category": "metrica",
+      "tier1Full": "velocidad histórica: promedio de puntos de historia completados y aceptados por iteración",
+      "tier2Short": "promedio histórico por iteración",
+      "tier3Whisper": "velocidad",
+      "neutralTranslation": "Velocidad"
+    },
+    {
+      "termId": "capex",
+      "term": "CapEx",
+      "category": "sigla",
+      "tier1Full": "Capital Expenditure: inversión de capital para adquirir o construir activos de largo plazo",
+      "tier2Short": "gasto de capital en activos",
+      "tier3Whisper": "inversión capital",
+      "neutralTranslation": "Gasto de Capital"
+    },
+    {
+      "termId": "opex",
+      "term": "OpEx",
+      "category": "sigla",
+      "tier1Full": "Operational Expenditure: gasto operativo recurrente en la operación diaria, suscripciones nube o soporte",
+      "tier2Short": "gasto operativo recurrente",
+      "tier3Whisper": "gasto operativo",
+      "neutralTranslation": "Gasto Operativo"
+    },
+    {
+      "termId": "tco",
+      "term": "TCO",
+      "category": "sigla",
+      "tier1Full": "Total Cost of Ownership: costo total de propiedad que suma adquisición, implementación, operación, soporte y retiro",
+      "tier2Short": "costo total de propiedad completo",
+      "tier3Whisper": "costo total",
+      "neutralTranslation": "Costo Total de Propiedad"
+    },
+    {
+      "termId": "cost_baseline",
+      "term": "Cost Baseline",
+      "category": "marco",
+      "tier1Full": "línea base de costos: presupuesto aprobado distribuido en el tiempo que incluye reservas de contingencia",
+      "tier2Short": "presupuesto aprobado en el tiempo",
+      "tier3Whisper": "línea base costo",
+      "neutralTranslation": "Línea Base de Costos"
+    },
+    {
+      "termId": "contingency_reserve",
+      "term": "Contingency Reserve",
+      "category": "metrica",
+      "tier1Full": "reserva de contingencia: fondo dentro de la línea base para riesgos identificados conocidos, bajo control del gestor",
+      "tier2Short": "reserva para riesgos identificados",
+      "tier3Whisper": "contingencia",
+      "neutralTranslation": "Reserva de Contingencia"
+    },
+    {
+      "termId": "management_reserve",
+      "term": "Management Reserve",
+      "category": "metrica",
+      "tier1Full": "reserva de gestión: fondo fuera de la línea base para imprevistos desconocidos, autorizado por el patrocinador o gobernanza",
+      "tier2Short": "reserva ejecutiva para imprevistos",
+      "tier3Whisper": "reserva gestión",
+      "neutralTranslation": "Reserva de Gestión"
+    },
+    {
+      "termId": "finops",
+      "term": "FinOps",
+      "category": "sigla",
+      "tier1Full": "Financial Operations: disciplina colaborativa para controlar y optimizar el gasto variable en nube y tecnología",
+      "tier2Short": "gestión financiera de nube y TI",
+      "tier3Whisper": "control nube",
+      "neutralTranslation": "Operaciones Financieras de Tecnología"
+    },
+    {
+      "termId": "risk_appetite",
+      "term": "Risk Appetite",
+      "category": "concepto",
+      "tier1Full": "apetito al riesgo: grado de incertidumbre que la organización está dispuesta a aceptar en busca de recompensa",
+      "tier2Short": "nivel de riesgo aceptable",
+      "tier3Whisper": "apetito riesgo",
+      "neutralTranslation": "Apetito al Riesgo"
+    },
+    {
+      "termId": "risk_register",
+      "term": "Risk Register",
+      "category": "marco",
+      "tier1Full": "registro de riesgos: repositorio vivo con causa, evento, efecto, probabilidad, impacto, respuesta y dueño de cada riesgo",
+      "tier2Short": "registro detallado de riesgos",
+      "tier3Whisper": "registro riesgos",
+      "neutralTranslation": "Registro de Riesgos"
+    },
+    {
+      "termId": "emv",
+      "term": "EMV",
+      "category": "sigla",
+      "tier1Full": "Expected Monetary Value: producto de la probabilidad por el impacto monetario de un riesgo para dimensionar contingencias",
+      "tier2Short": "valor monetario esperado",
+      "tier3Whisper": "valor esperado",
+      "neutralTranslation": "Valor Monetario Esperado"
+    },
+    {
+      "termId": "monte_carlo",
+      "term": "Monte Carlo",
+      "category": "concepto",
+      "tier1Full": "simulación estocástica de miles de escenarios para estimar probabilidades de cumplimiento de costo o fecha",
+      "tier2Short": "simulación probabilística de escenarios",
+      "tier3Whisper": "simulación",
+      "neutralTranslation": "Simulación de Monte Carlo"
+    },
+    {
+      "termId": "residual_risk",
+      "term": "Residual Risk",
+      "category": "concepto",
+      "tier1Full": "riesgo residual: riesgo que permanece activo después de aplicar la estrategia de respuesta planificada",
+      "tier2Short": "riesgo remanente tras responder",
+      "tier3Whisper": "riesgo restante",
+      "neutralTranslation": "Riesgo Residual"
+    },
+    {
+      "termId": "make_or_buy",
+      "term": "Make-or-Buy",
+      "category": "concepto",
+      "tier1Full": "análisis hacer o comprar: evaluación estratégica para decidir si desarrollar internamente o contratar a un tercero",
+      "tier2Short": "decisión entre interno o proveedor",
+      "tier3Whisper": "hacer o comprar",
+      "neutralTranslation": "Hacer o Comprar"
+    },
+    {
+      "termId": "sourcing_strategy",
+      "term": "Sourcing Strategy",
+      "category": "marco",
+      "tier1Full": "estrategia de abastecimiento: plan que define qué capacidades se adquieren fuera, bajo qué modelo contractual y con qué controles",
+      "tier2Short": "estrategia de compras y alianzas",
+      "tier3Whisper": "abastecimiento",
+      "neutralTranslation": "Estrategia de Abastecimiento"
+    },
+    {
+      "termId": "vendor_lock_in",
+      "term": "Vendor Lock-In",
+      "category": "concepto",
+      "tier1Full": "dependencia del proveedor: situación en que migrar a otro proveedor resulta prohibitivo por costos o arquitectura cerrada",
+      "tier2Short": "cautiverio tecnológico con proveedor",
+      "tier3Whisper": "dependencia proveedor",
+      "neutralTranslation": "Dependencia del proveedor"
+    },
+    {
+      "termId": "dora_eu",
+      "term": "DORA (UE)",
+      "category": "sigla",
+      "tier1Full": "Digital Operational Resilience Act: regulación europea que exige gobernanza estricta sobre proveedores tecnológicos críticos",
+      "tier2Short": "norma europea de resiliencia digital",
+      "tier3Whisper": "regulación DORA",
+      "neutralTranslation": "Ley de Resiliencia Operativa Digital"
+    },
+    {
+      "termId": "kickoff",
+      "term": "Kickoff",
+      "category": "concepto",
+      "tier1Full": "reunión de arranque: encuentro para alinear propósito, reglas de ejecución, hitos y compromisos antes de construir",
+      "tier2Short": "reunión de alineación de arranque",
+      "tier3Whisper": "arranque",
+      "neutralTranslation": "Reunión de inicio"
+    },
+    {
+      "termId": "issue_log",
+      "term": "Issue Log",
+      "category": "marco",
+      "tier1Full": "registro de incidentes o problemas actuales: listado con severidad, responsable y fecha límite de resolución",
+      "tier2Short": "registro de problemas activos",
+      "tier3Whisper": "registro issues",
+      "neutralTranslation": "Registro de Incidentes"
+    },
+    {
+      "termId": "triage",
+      "term": "Triage",
+      "category": "concepto",
+      "tier1Full": "clasificación y priorización rápida de incidentes separando severidad técnica de prioridad de negocio",
+      "tier2Short": "clasificación rápida por prioridad",
+      "tier3Whisper": "priorización",
+      "neutralTranslation": "Clasificación y priorización"
+    },
+    {
+      "termId": "qa",
+      "term": "QA",
+      "category": "sigla",
+      "tier1Full": "Quality Assurance: aseguramiento preventivo enfocado en auditar y mejorar los procesos para evitar defectos",
+      "tier2Short": "aseguramiento preventivo de procesos",
+      "tier3Whisper": "aseguramiento calidad",
+      "neutralTranslation": "Aseguramiento de la Calidad"
+    },
+    {
+      "termId": "qc",
+      "term": "QC",
+      "category": "sigla",
+      "tier1Full": "Quality Control: control e inspección directa de los entregables para detectar defectos antes de entregarlos",
+      "tier2Short": "inspección y pruebas del entregable",
+      "tier3Whisper": "control calidad",
+      "neutralTranslation": "Control de Calidad"
+    },
+    {
+      "termId": "quality_gate",
+      "term": "Quality Gate",
+      "category": "concepto",
+      "tier1Full": "compuerta de calidad: verificación obligatoria que debe aprobarse antes de promover código o pasar a la siguiente etapa",
+      "tier2Short": "control de calidad obligatorio",
+      "tier3Whisper": "filtro calidad",
+      "neutralTranslation": "Compuerta de calidad"
+    },
+    {
+      "termId": "rca",
+      "term": "RCA",
+      "category": "sigla",
+      "tier1Full": "Root Cause Analysis: análisis sistemático para descubrir la falla raíz de un problema en lugar de buscar culpables",
+      "tier2Short": "análisis de causa raíz",
+      "tier3Whisper": "causa raíz",
+      "neutralTranslation": "Análisis de Causa Raíz"
+    },
+    {
+      "termId": "tacit_knowledge",
+      "term": "Tacit Knowledge",
+      "category": "concepto",
+      "tier1Full": "conocimiento tácito: experiencia práctica difícil de documentar que reside en las personas y se transfiere colaborando",
+      "tier2Short": "saber práctico en las personas",
+      "tier3Whisper": "conocimiento tácito",
+      "neutralTranslation": "Conocimiento tácito"
+    },
+    {
+      "termId": "explicit_knowledge",
+      "term": "Explicit Knowledge",
+      "category": "concepto",
+      "tier1Full": "conocimiento explícito: saber codificado en manuales, wikis, diagramas o código documentado",
+      "tier2Short": "conocimiento documentado y transferible",
+      "tier3Whisper": "conocimiento escrito",
+      "neutralTranslation": "Conocimiento explícito"
+    },
+    {
+      "termId": "lessons_learned",
+      "term": "Lessons Learned",
+      "category": "concepto",
+      "tier1Full": "lecciones aprendidas: aprendizajes capturados durante todo el proyecto para mejorar el desempeño presente y futuro",
+      "tier2Short": "aprendizajes capturados en marcha",
+      "tier3Whisper": "lecciones",
+      "neutralTranslation": "Lecciones Aprendidas"
+    },
+    {
+      "termId": "blameless_postmortem",
+      "term": "Blameless Postmortem",
+      "category": "concepto",
+      "tier1Full": "análisis post-incidente sin culpa personal: investiga fallas del sistema manteniendo rendición de cuentas constructiva",
+      "tier2Short": "análisis sistémico sin cacería de culpables",
+      "tier3Whisper": "postmortem sistémico",
+      "neutralTranslation": "Análisis posterior sin culpa"
+    },
+    {
+      "termId": "rag_status",
+      "term": "RAG Status",
+      "category": "sigla",
+      "tier1Full": "Red / Amber / Green: semáforo de estado basado en umbrales objetivos acordados, no en sensaciones subjetivas",
+      "tier2Short": "semáforo rojo, ámbar y verde",
+      "tier3Whisper": "semáforo",
+      "neutralTranslation": "Estado Rojo, Ámbar y Verde"
+    },
+    {
+      "termId": "war_room",
+      "term": "War Room",
+      "category": "concepto",
+      "tier1Full": "sala de crisis o coordinación intensiva para resolver incidentes críticos separando coordinación de ejecución técnica",
+      "tier2Short": "centro de coordinación de crisis",
+      "tier3Whisper": "sala de crisis",
+      "neutralTranslation": "Sala de comando o crisis"
+    },
+    {
+      "termId": "observability",
+      "term": "Observability",
+      "category": "concepto",
+      "tier1Full": "observabilidad: capacidad de entender el estado interno de un sistema en producción mediante logs, métricas y trazas",
+      "tier2Short": "visibilidad en vivo mediante telemetría",
+      "tier3Whisper": "telemetría",
+      "neutralTranslation": "Observabilidad"
+    },
+    {
+      "termId": "progressive_delivery",
+      "term": "Progressive Delivery",
+      "category": "concepto",
+      "tier1Full": "entrega progresiva: liberar cambios gradualmente a subconjuntos pequeños de usuarios para reducir impacto de fallas",
+      "tier2Short": "despliegue gradual controlado",
+      "tier3Whisper": "entrega gradual",
+      "neutralTranslation": "Entrega progresiva"
+    },
+    {
+      "termId": "blast_radius",
+      "term": "Blast Radius",
+      "category": "concepto",
+      "tier1Full": "radio de impacto: alcance máximo de usuarios o servicios afectados si un cambio o incidente falla",
+      "tier2Short": "alcance máximo de una falla",
+      "tier3Whisper": "impacto potencial",
+      "neutralTranslation": "Radio de impacto"
+    },
+    {
+      "termId": "procurement",
+      "term": "Procurement",
+      "category": "concepto",
+      "tier1Full": "gestión de adquisiciones: planificación, licitación, contratación y control de proveedores externos",
+      "tier2Short": "gestión de compras y contratos",
+      "tier3Whisper": "adquisiciones",
+      "neutralTranslation": "Adquisiciones"
+    },
+    {
+      "termId": "sow",
+      "term": "SOW",
+      "category": "sigla",
+      "tier1Full": "Statement of Work: documento contractual que especifica entregables, niveles de servicio y alcance esperado del proveedor",
+      "tier2Short": "enunciado del trabajo contratado",
+      "tier3Whisper": "alcance contractual",
+      "neutralTranslation": "Enunciado del Trabajo"
+    },
+    {
+      "termId": "rfi",
+      "term": "RFI",
+      "category": "sigla",
+      "tier1Full": "Request for Information: consulta exploratoria al mercado para conocer capacidades de proveedores antes de licitar",
+      "tier2Short": "solicitud exploratoria de información",
+      "tier3Whisper": "consulta mercado",
+      "neutralTranslation": "Solicitud de Información"
+    },
+    {
+      "termId": "rfp",
+      "term": "RFP",
+      "category": "sigla",
+      "tier1Full": "Request for Proposal: licitación formal donde los proveedores proponen solución técnica, metodología y precio",
+      "tier2Short": "solicitud de propuesta técnica y económica",
+      "tier3Whisper": "solicitud propuesta",
+      "neutralTranslation": "Solicitud de Propuesta"
+    },
+    {
+      "termId": "rfq",
+      "term": "RFQ",
+      "category": "sigla",
+      "tier1Full": "Request for Quotation: solicitud de cotización cuando la especificación ya es estándar y se compara precio y plazo",
+      "tier2Short": "solicitud directa de cotización",
+      "tier3Whisper": "cotización",
+      "neutralTranslation": "Solicitud de Cotización"
+    },
+    {
+      "termId": "itt",
+      "term": "ITT",
+      "category": "sigla",
+      "tier1Full": "Invitation to Tender: invitación formal a licitar usada especialmente en compras públicas y reguladas",
+      "tier2Short": "invitación formal a licitación",
+      "tier3Whisper": "licitación formal",
+      "neutralTranslation": "Invitación a Licitar"
+    },
+    {
+      "termId": "bidder_conference",
+      "term": "Bidder Conference",
+      "category": "concepto",
+      "tier1Full": "conferencia de postores: sesión transparente para responder dudas de todos los proveedores en igualdad de condiciones",
+      "tier2Short": "sesión abierta de aclaraciones",
+      "tier3Whisper": "ronda de dudas",
+      "neutralTranslation": "Conferencia de postores"
+    },
+    {
+      "termId": "due_diligence",
+      "term": "Due Diligence",
+      "category": "concepto",
+      "tier1Full": "debida diligencia: verificación previa de solvencia financiera, seguridad, referencias y capacidad real del proveedor",
+      "tier2Short": "auditoría previa del proveedor",
+      "tier3Whisper": "verificación previa",
+      "neutralTranslation": "Debida diligencia"
+    },
+    {
+      "termId": "best_value",
+      "term": "Best Value",
+      "category": "concepto",
+      "tier1Full": "mejor relación valor-precio: seleccionar al proveedor combinando calidad, riesgo y TCO en vez de elegir solo el más barato",
+      "tier2Short": "mejor balance calidad y costo",
+      "tier3Whisper": "mejor valor",
+      "neutralTranslation": "Mejor valor"
+    },
+    {
+      "termId": "ffp",
+      "term": "FFP",
+      "category": "sigla",
+      "tier1Full": "Firm Fixed Price: contrato de precio fijo cerrado donde el proveedor asume el riesgo de sobrecosto si el alcance está claro",
+      "tier2Short": "contrato de precio fijo cerrado",
+      "tier3Whisper": "precio fijo",
+      "neutralTranslation": "Precio Fijo Cerrado"
+    },
+    {
+      "termId": "cost_reimbursable",
+      "term": "Cost-Reimbursable",
+      "category": "concepto",
+      "tier1Full": "contrato de costo reembolsable: el comprador paga costos reales justificados más un honorario por incertidumbre alta",
+      "tier2Short": "reembolso de costos más honorario",
+      "tier3Whisper": "costo reembolsable",
+      "neutralTranslation": "Costo Reembolsable"
+    },
+    {
+      "termId": "tm_contract",
+      "term": "T&M",
+      "category": "sigla",
+      "tier1Full": "Time and Materials: contrato híbrido por tarifa horaria y materiales cuando el alcance aún evoluciona",
+      "tier2Short": "contrato por tiempo y materiales",
+      "tier3Whisper": "tiempo y materiales",
+      "neutralTranslation": "Tiempo y Materiales"
+    },
+    {
+      "termId": "target_cost",
+      "term": "Target-Cost",
+      "category": "concepto",
+      "tier1Full": "contrato de costo objetivo: comprador y proveedor comparten ahorros o sobrecostos bajo una fórmula acordada",
+      "tier2Short": "riesgo y ahorro compartido",
+      "tier3Whisper": "costo objetivo",
+      "neutralTranslation": "Contrato de Costo Objetivo"
+    },
+    {
+      "termId": "sla",
+      "term": "SLA",
+      "category": "sigla",
+      "tier1Full": "Service Level Agreement: acuerdo contractual que fija niveles mínimos de disponibilidad, respuesta y penalidades",
+      "tier2Short": "acuerdo de nivel de servicio",
+      "tier3Whisper": "nivel de servicio",
+      "neutralTranslation": "Acuerdo de Nivel de Servicio"
+    },
+    {
+      "termId": "kpi",
+      "term": "KPI",
+      "category": "sigla",
+      "tier1Full": "Key Performance Indicator: indicador clave cuantitativo para evaluar el desempeño frente a un objetivo",
+      "tier2Short": "indicador clave de desempeño",
+      "tier3Whisper": "indicador clave",
+      "neutralTranslation": "Indicador Clave de Desempeño"
+    },
+    {
+      "termId": "claims",
+      "term": "Claims",
+      "category": "concepto",
+      "tier1Full": "reclamaciones contractuales: disputas formales sobre compensación, cambios o incumplimientos entre comprador y vendedor",
+      "tier2Short": "reclamos formales de contrato",
+      "tier3Whisper": "reclamaciones",
+      "neutralTranslation": "Reclamaciones"
+    },
+    {
+      "termId": "adr",
+      "term": "ADR",
+      "category": "sigla",
+      "tier1Full": "Alternative Dispute Resolution: mediación o arbitraje para resolver disputas sin llegar a juicio prolongado",
+      "tier2Short": "resolución alternativa de disputas",
+      "tier3Whisper": "mediación",
+      "neutralTranslation": "Resolución Alternativa de Disputas"
+    },
+    {
+      "termId": "nis2",
+      "term": "NIS2",
+      "category": "sigla",
+      "tier1Full": "Directiva europea de ciberseguridad que impone controles obligatorios sobre la cadena de suministro tecnológica",
+      "tier2Short": "directiva europea de ciberseguridad",
+      "tier3Whisper": "directiva NIS2",
+      "neutralTranslation": "Directiva de Seguridad de Redes e Información 2"
+    },
+    {
+      "termId": "leading_indicator",
+      "term": "Leading Indicator",
+      "category": "metrica",
+      "tier1Full": "indicador adelantado: señal temprana que predice tendencias futuras y permite actuar antes de que ocurra el desvío",
+      "tier2Short": "métrica predictiva temprana",
+      "tier3Whisper": "señal temprana",
+      "neutralTranslation": "Indicador adelantado"
+    },
+    {
+      "termId": "lagging_indicator",
+      "term": "Lagging Indicator",
+      "category": "metrica",
+      "tier1Full": "indicador rezagado: métrica que mide resultados ya ocurridos, útil para confirmar desempeño histórico",
+      "tier2Short": "métrica de resultado histórico",
+      "tier3Whisper": "métrica histórica",
+      "neutralTranslation": "Indicador rezagado"
+    },
+    {
+      "termId": "dashboard",
+      "term": "Dashboard",
+      "category": "marco",
+      "tier1Full": "tablero de control visual que resume salud, tendencias y pronósticos para facilitar decisiones rápidas",
+      "tier2Short": "tablero visual de decisiones",
+      "tier3Whisper": "tablero",
+      "neutralTranslation": "Tablero de control"
+    },
+    {
+      "termId": "forecast",
+      "term": "Forecast",
+      "category": "concepto",
+      "tier1Full": "pronóstico cuantificado de fecha o costo futuro basado en el desempeño real acumulado hasta hoy",
+      "tier2Short": "pronóstico basado en evidencia",
+      "tier3Whisper": "pronóstico",
+      "neutralTranslation": "Pronóstico"
+    },
+    {
+      "termId": "bac",
+      "term": "BAC",
+      "category": "sigla",
+      "tier1Full": "Budget at Completion: presupuesto total autorizado de la línea base para todo el proyecto",
+      "tier2Short": "presupuesto total autorizado",
+      "tier3Whisper": "presupuesto total",
+      "neutralTranslation": "Presupuesto a la Conclusión"
+    },
+    {
+      "termId": "cv",
+      "term": "CV",
+      "category": "metrica",
+      "tier1Full": "Cost Variance: variación del costo (EV menos AC); valores negativos indican sobrecosto",
+      "tier2Short": "variación del costo",
+      "tier3Whisper": "desvío costo",
+      "neutralTranslation": "Variación del Costo"
+    },
+    {
+      "termId": "sv",
+      "term": "SV",
+      "category": "metrica",
+      "tier1Full": "Schedule Variance: variación del cronograma (EV menos PV); valores negativos indican retraso",
+      "tier2Short": "variación del cronograma",
+      "tier3Whisper": "desvío tiempo",
+      "neutralTranslation": "Variación del Cronograma"
+    },
+    {
+      "termId": "etc",
+      "term": "ETC",
+      "category": "metrica",
+      "tier1Full": "Estimate to Complete: dinero adicional estimado necesario desde hoy hasta terminar el proyecto",
+      "tier2Short": "costo restante por gastar",
+      "tier3Whisper": "por completar",
+      "neutralTranslation": "Estimación para Completar"
+    },
+    {
+      "termId": "vac",
+      "term": "VAC",
+      "category": "metrica",
+      "tier1Full": "Variance at Completion: diferencia proyectada entre el presupuesto total y el costo final estimado (BAC menos EAC)",
+      "tier2Short": "variación proyectada al cierre",
+      "tier3Whisper": "margen final",
+      "neutralTranslation": "Variación a la Conclusión"
+    },
+    {
+      "termId": "tcpi",
+      "term": "TCPI",
+      "category": "metrica",
+      "tier1Full": "To-Complete Performance Index: eficiencia de costo requerida en el trabajo restante para cumplir la meta financiera",
+      "tier2Short": "eficiencia requerida para cerrar",
+      "tier3Whisper": "eficiencia meta",
+      "neutralTranslation": "Índice de Desempeño del Trabajo por Completar"
+    },
+    {
+      "termId": "kri",
+      "term": "KRI",
+      "category": "sigla",
+      "tier1Full": "Key Risk Indicator: indicador temprano que mide si la exposición a un riesgo está subiendo hacia el umbral crítico",
+      "tier2Short": "indicador clave de riesgo",
+      "tier3Whisper": "alerta riesgo",
+      "neutralTranslation": "Indicador Clave de Riesgo"
+    },
+    {
+      "termId": "bus_factor",
+      "term": "Bus Factor",
+      "category": "metrica",
+      "tier1Full": "factor autobús: número mínimo de personas clave cuya ausencia repentina paralizaría un componente crítico",
+      "tier2Short": "concentración crítica de conocimiento",
+      "tier3Whisper": "dependencia única",
+      "neutralTranslation": "Factor de concentración de conocimiento"
+    },
+    {
+      "termId": "dora_metrics",
+      "term": "DORA Metrics",
+      "category": "metrica",
+      "tier1Full": "cuatro métricas de entrega de software: frecuencia de despliegue, tiempo de cambio, tasa de fallas y tiempo de recuperación",
+      "tier2Short": "métricas de velocidad y estabilidad",
+      "tier3Whisper": "métricas DORA",
+      "neutralTranslation": "Métricas DORA de entrega"
+    },
+    {
+      "termId": "change_request",
+      "term": "Change Request",
+      "category": "marco",
+      "tier1Full": "solicitud formal de cambio que documenta motivo, alcance afectado e impacto multidimensional antes de aprobar",
+      "tier2Short": "solicitud formal de cambio",
+      "tier3Whisper": "solicitud cambio",
+      "neutralTranslation": "Solicitud de Cambio"
+    },
+    {
+      "termId": "ccb",
+      "term": "CCB",
+      "category": "sigla",
+      "tier1Full": "Change Control Board: comité formal con autoridad para aprobar, rechazar o diferir cambios sobre líneas base",
+      "tier2Short": "comité de control de cambios",
+      "tier3Whisper": "comité cambios",
+      "neutralTranslation": "Comité de Control de Cambios"
+    },
+    {
+      "termId": "baseline",
+      "term": "Baseline",
+      "category": "marco",
+      "tier1Full": "línea base aprobada de alcance, cronograma o costo usada como referencia oficial para medir desviaciones",
+      "tier2Short": "referencia oficial aprobada",
+      "tier3Whisper": "línea base",
+      "neutralTranslation": "Línea Base"
+    },
+    {
+      "termId": "rebaseline",
+      "term": "Rebaseline",
+      "category": "concepto",
+      "tier1Full": "restablecimiento formal de la línea base cuando un cambio aprobado modifica sustancialmente el plan original",
+      "tier2Short": "actualización formal de línea base",
+      "tier3Whisper": "nueva línea base",
+      "neutralTranslation": "Restablecimiento de línea base"
+    },
+    {
+      "termId": "mcda",
+      "term": "MCDA",
+      "category": "sigla",
+      "tier1Full": "Multicriteria Decision Analysis: matriz ponderada para evaluar cambios u opciones comparando valor, costo, riesgo y tiempo",
+      "tier2Short": "análisis de decisión multicriterio",
+      "tier3Whisper": "matriz ponderada",
+      "neutralTranslation": "Análisis de Decisión Multicriterio"
+    },
+    {
+      "termId": "fallback_plan",
+      "term": "Fallback Plan",
+      "category": "concepto",
+      "tier1Full": "plan de respaldo alternativo predefinido que se activa si la respuesta principal al riesgo no funciona",
+      "tier2Short": "plan B preacordado",
+      "tier3Whisper": "plan respaldo",
+      "neutralTranslation": "Plan de respaldo"
+    },
+    {
+      "termId": "workaround",
+      "term": "Workaround",
+      "category": "concepto",
+      "tier1Full": "solución temporal no planificada aplicada de urgencia frente a un riesgo imprevisto que ya ocurrió",
+      "tier2Short": "parche temporal ante imprevisto",
+      "tier3Whisper": "solución temporal",
+      "neutralTranslation": "Solución temporal"
+    },
+    {
+      "termId": "uat",
+      "term": "UAT",
+      "category": "sigla",
+      "tier1Full": "User Acceptance Testing: pruebas ejecutadas por usuarios finales para validar que el sistema resuelve el negocio real",
+      "tier2Short": "pruebas de aceptación de usuario",
+      "tier3Whisper": "aceptación usuario",
+      "neutralTranslation": "Pruebas de Aceptación del Usuario"
+    },
+    {
+      "termId": "feature_flag",
+      "term": "Feature Flag",
+      "category": "concepto",
+      "tier1Full": "bandera de funcionalidad: interruptor de configuración que separa el despliegue técnico del código de su activación al usuario",
+      "tier2Short": "interruptor de activación en vivo",
+      "tier3Whisper": "interruptor",
+      "neutralTranslation": "Bandera de funcionalidad"
+    },
+    {
+      "termId": "canary_release",
+      "term": "Canary Release",
+      "category": "concepto",
+      "tier1Full": "liberación canario: activar una nueva versión primero para un porcentaje mínimo de usuarios y validar telemetría",
+      "tier2Short": "despliegue inicial a grupo mínimo",
+      "tier3Whisper": "canario",
+      "neutralTranslation": "Liberación canario"
+    },
+    {
+      "termId": "blue_green",
+      "term": "Blue-Green Deployment",
+      "category": "concepto",
+      "tier1Full": "despliegue azul-verde: mantener dos entornos idénticos para conmutar tráfico al instante o revertir sin caída",
+      "tier2Short": "dos entornos para conmutar seguro",
+      "tier3Whisper": "azul-verde",
+      "neutralTranslation": "Despliegue Azul-Verde"
+    },
+    {
+      "termId": "rollback",
+      "term": "Rollback",
+      "category": "concepto",
+      "tier1Full": "reversión inmediata hacia la última versión estable cuando un despliegue provoca fallas críticas",
+      "tier2Short": "reversión a versión estable",
+      "tier3Whisper": "reversión",
+      "neutralTranslation": "Reversión"
+    },
+    {
+      "termId": "release_plan",
+      "term": "Release Plan",
+      "category": "marco",
+      "tier1Full": "plan de liberación: hoja de ruta por horizontes que agrupa incrementos de valor hacia metas de negocio",
+      "tier2Short": "plan de liberaciones de valor",
+      "tier3Whisper": "plan releases",
+      "neutralTranslation": "Plan de Liberación"
+    },
+    {
+      "termId": "kanban",
+      "term": "Kanban",
+      "category": "marco",
+      "tier1Full": "método visual de flujo que limita el trabajo en curso y usa sistema pull para eliminar cuellos de botella",
+      "tier2Short": "sistema visual de flujo continuo",
+      "tier3Whisper": "flujo Kanban",
+      "neutralTranslation": "Tablero de flujo Kanban"
+    },
+    {
+      "termId": "pull_system",
+      "term": "Pull System",
+      "category": "concepto",
+      "tier1Full": "sistema de arrastre: solo se inicia un nuevo ítem cuando hay capacidad libre, evitando sobrecargar el flujo",
+      "tier2Short": "tomar trabajo solo al haber capacidad",
+      "tier3Whisper": "arrastre",
+      "neutralTranslation": "Sistema de arrastre"
+    },
+    {
+      "termId": "wip",
+      "term": "WIP",
+      "category": "sigla",
+      "tier1Full": "Work in Progress: cantidad de elementos de trabajo iniciados que aún no están terminados",
+      "tier2Short": "trabajo en curso activo",
+      "tier3Whisper": "en curso",
+      "neutralTranslation": "Trabajo en Curso"
+    },
+    {
+      "termId": "littles_law",
+      "term": "Little's Law",
+      "category": "metrica",
+      "tier1Full": "Ley de Little: relación matemática que muestra que el WIP promedio equivale a la tasa de salida por el tiempo de ciclo",
+      "tier2Short": "relación WIP, throughput y tiempo",
+      "tier3Whisper": "Ley de Little",
+      "neutralTranslation": "Ley de Little"
+    },
+    {
+      "termId": "cfd",
+      "term": "CFD",
+      "category": "sigla",
+      "tier1Full": "Cumulative Flow Diagram: gráfico de áreas que muestra estabilidad del flujo, WIP acumulado y cuellos de botella",
+      "tier2Short": "diagrama de flujo acumulativo",
+      "tier3Whisper": "flujo acumulativo",
+      "neutralTranslation": "Diagrama de Flujo Acumulativo"
+    },
+    {
+      "termId": "lead_time",
+      "term": "Lead Time",
+      "category": "metrica",
+      "tier1Full": "tiempo de entrega total desde que el cliente realiza la solicitud hasta que recibe el valor en producción",
+      "tier2Short": "tiempo desde solicitud hasta entrega",
+      "tier3Whisper": "tiempo total",
+      "neutralTranslation": "Tiempo de entrega"
+    },
+    {
+      "termId": "cycle_time",
+      "term": "Cycle Time",
+      "category": "metrica",
+      "tier1Full": "tiempo de ciclo: lapso desde que el equipo empieza activamente un ítem hasta que queda terminado",
+      "tier2Short": "tiempo activo de ejecución",
+      "tier3Whisper": "tiempo ciclo",
+      "neutralTranslation": "Tiempo de ciclo"
+    },
+    {
+      "termId": "throughput",
+      "term": "Throughput",
+      "category": "metrica",
+      "tier1Full": "rendimiento de salida: número de ítems completados por unidad de tiempo",
+      "tier2Short": "ítems terminados por periodo",
+      "tier3Whisper": "tasa de salida",
+      "neutralTranslation": "Tasa de rendimiento"
+    },
+    {
+      "termId": "wsjf",
+      "term": "WSJF",
+      "category": "sigla",
+      "tier1Full": "Weighted Shortest Job First: técnica de priorización que divide el costo de retraso entre el tamaño del trabajo",
+      "tier2Short": "priorización por costo de retraso",
+      "tier3Whisper": "prioridad WSJF",
+      "neutralTranslation": "Trabajo Más Corto Ponderado Primero"
+    },
+    {
+      "termId": "cicd",
+      "term": "CI/CD",
+      "category": "sigla",
+      "tier1Full": "Continuous Integration / Continuous Delivery: automatización de pruebas, integración y despliegue para lotes pequeños",
+      "tier2Short": "integración y entrega continua",
+      "tier3Whisper": "automatización entrega",
+      "neutralTranslation": "Integración y Entrega Continua"
+    },
+    {
+      "termId": "devsecops",
+      "term": "DevSecOps",
+      "category": "concepto",
+      "tier1Full": "integrar prácticas y controles automatizados de seguridad desde el diseño y flujo continuo, no solo al final",
+      "tier2Short": "seguridad integrada en el flujo",
+      "tier3Whisper": "seguridad continua",
+      "neutralTranslation": "Desarrollo, Seguridad y Operaciones"
+    },
+    {
+      "termId": "agile_theatre",
+      "term": "Agile Theatre",
+      "category": "concepto",
+      "tier1Full": "teatro ágil: adoptar ceremonias y nombres ágiles de forma superficial sin empoderamiento, flujo ni entrega real de valor",
+      "tier2Short": "agilidad superficial sin cambio real",
+      "tier3Whisper": "teatro ágil",
+      "neutralTranslation": "Teatro ágil"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Guía de Estudio GPS · PMBOK 8",
+  "short_name": "Guía GPS",
+  "description": "Guía interactiva mobile-first y simuladores para Gestión de Proyectos de Software (UNMSM, PMBOK 8).",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0F172A",
+  "theme_color": "#0F172A",
+  "lang": "es"
+}

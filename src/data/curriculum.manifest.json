@@ -1,0 +1,261 @@
+{
+  "corpusVersion": "2026.2-full-c1-c13",
+  "courseTitle": "Gestión de Proyectos de Software",
+  "professor": "Mg. PMP Yamil Quiñones Nieto",
+  "term": "UNMSM · Ciclo 2026-II",
+  "framework": "PMBOK® Guide 8.ª edición (2025)",
+  "units": [
+    {
+      "id": "U1",
+      "code": "U1",
+      "title": "Fundamentos, Principios y Gobernanza",
+      "deliverable": "PE1",
+      "summary": "Valor, principios PMBOK® 8, ciclos de vida, enfoque, gobernanza e interesados."
+    },
+    {
+      "id": "U2",
+      "code": "U2",
+      "title": "Planificación Integrada del Proyecto",
+      "deliverable": "PE2",
+      "summary": "Alcance, cronograma (CPM), recursos (RACI), finanzas, reservas, riesgos y sourcing."
+    },
+    {
+      "id": "U3",
+      "code": "U3",
+      "title": "Ejecución, Adquisiciones y Control",
+      "deliverable": "PE3",
+      "summary": "Ejecución, calidad (QA/QC), adquisiciones, monitoreo EVM y control integrado de cambios."
+    },
+    {
+      "id": "U4",
+      "code": "U4",
+      "title": "Adaptación, IA y Cierre de Valor",
+      "deliverable": "PE4",
+      "summary": "Gestión ágil/híbrida, Kanban/DORA, IA aplicada, cierre formal y defensa de valor."
+    }
+  ],
+  "nodes": [
+    {
+      "id": "u1-c01",
+      "unitId": "U1",
+      "kind": "class",
+      "status": "published",
+      "week": 1,
+      "title": "Clase 1 · Introducción y Evolución PMBOK® 6 → 7 → 8",
+      "subtitle": "Proyecto vs. producto/programa/portafolio, cadena de valor, Standard + Guide y sistema de entrega.",
+      "sourcePdf": "clase01.pdf",
+      "slideCount": 51,
+      "simulatorId": "vn-t1"
+    },
+    {
+      "id": "u1-c02",
+      "unitId": "U1",
+      "kind": "class",
+      "status": "published",
+      "week": 2,
+      "title": "Clase 2 · Principios, Entorno, Ética y Gobernanza",
+      "subtitle": "Los 6 principios de PMBOK® 8, entorno organizacional (EEFs/OPAs), roles y ética profesional.",
+      "sourcePdf": "clase02.pdf",
+      "slideCount": 66,
+      "simulatorId": "vn-t1"
+    },
+    {
+      "id": "u1-c03",
+      "unitId": "U1",
+      "kind": "class",
+      "status": "published",
+      "week": 3,
+      "title": "Clase 3 · Ciclos de Vida, Enfoques, Focus Areas y Tailoring",
+      "subtitle": "Predictivo, adaptativo e híbrido, cadencia de entrega y cierre del Tramo 1.",
+      "sourcePdf": "clase03.pdf",
+      "slideCount": 68,
+      "simulatorId": "vn-t1"
+    },
+    {
+      "id": "u1-c04",
+      "unitId": "U1",
+      "kind": "class",
+      "status": "published",
+      "week": 4,
+      "title": "Clase 4 · Gobernanza e Interesados (Cierre PE1)",
+      "subtitle": "Derechos de decisión, Business Case, Project Charter y matriz poder/interés.",
+      "sourcePdf": "clase04.pdf",
+      "slideCount": 72,
+      "simulatorId": "vn-t2"
+    },
+    {
+      "id": "u2-c05",
+      "unitId": "U2",
+      "kind": "class",
+      "status": "published",
+      "week": 5,
+      "title": "Clase 5 · Dominio de Alcance y Estructura (WBS)",
+      "subtitle": "Requisitos, Scope Statement, EDT/WBS, VBS, backlog y criterios de aceptación.",
+      "sourcePdf": "clase05.pdf",
+      "slideCount": 68,
+      "simulatorId": "vn-t2",
+      "notes": "Anomalía verificada: portada de clase05.pdf imprime 'CLASE 12' por error tipográfico."
+    },
+    {
+      "id": "u2-c06",
+      "unitId": "U2",
+      "kind": "class",
+      "status": "published",
+      "week": 6,
+      "title": "Clase 6 · Cronograma (CPM) y Recursos (RACI)",
+      "subtitle": "Red de actividades, Forward/Backward Pass, holguras, Critical Path Drag y cierre Tramo 2.",
+      "sourcePdf": "clase06.pdf",
+      "slideCount": 72,
+      "simulatorId": "vn-t2"
+    },
+    {
+      "id": "u2-c07",
+      "unitId": "U2",
+      "kind": "class",
+      "status": "published",
+      "week": 7,
+      "title": "Clase 7 · Finanzas, Riesgos y Sourcing (Cierre PE2)",
+      "subtitle": "Línea base de costos, reservas, EMV, make-or-buy e integración de planes.",
+      "sourcePdf": "clase07.pdf",
+      "slideCount": 77,
+      "simulatorId": "vn-t3"
+    },
+    {
+      "id": "u2-m08-parcial",
+      "unitId": "U2",
+      "kind": "exam_milestone",
+      "status": "planned",
+      "week": 8,
+      "title": "Semana 8 · Examen Parcial (EP — 30 %)",
+      "subtitle": "Evaluación acumulativa de Unidades 1 y 2 (Clases 1 a 7).",
+      "sourcePdf": null,
+      "slideCount": null,
+      "simulatorId": null
+    },
+    {
+      "id": "u3-c09",
+      "unitId": "U3",
+      "kind": "class",
+      "status": "published",
+      "week": 9,
+      "title": "Clase 9 · Ejecución del Proyecto y QA",
+      "subtitle": "Executing Focus Area, gestión de issues, aseguramiento de calidad y conocimiento.",
+      "sourcePdf": "clase09.pdf",
+      "slideCount": 78,
+      "simulatorId": "vn-t3"
+    },
+    {
+      "id": "u3-c10",
+      "unitId": "U3",
+      "kind": "class",
+      "status": "published",
+      "week": 10,
+      "title": "Clase 10 · Adquisiciones y Proveedores",
+      "subtitle": "TCO, RFI/RFP/RFQ/ITT, tipos de contrato, claims y cierre del Tramo 3.",
+      "sourcePdf": "clase10.pdf",
+      "slideCount": 82,
+      "simulatorId": "vn-t3"
+    },
+    {
+      "id": "u3-c11",
+      "unitId": "U3",
+      "kind": "class",
+      "status": "published",
+      "week": 11,
+      "title": "Clase 11 · Monitoreo, Control y EVM",
+      "subtitle": "Dashboards, forecasts, Valor Ganado (PV/EV/AC/CPI/SPI/EAC) y métricas DORA.",
+      "sourcePdf": "clase11.pdf",
+      "slideCount": 84,
+      "simulatorId": "vn-t4"
+    },
+    {
+      "id": "u3-c12",
+      "unitId": "U3",
+      "kind": "class",
+      "status": "published",
+      "week": 12,
+      "title": "Clase 12 · Cambios (CCB), Riesgos y QC (Cierre PE3)",
+      "subtitle": "Comité de control de cambios, control de calidad, validación y entrega progresiva.",
+      "sourcePdf": "clase12.pdf",
+      "slideCount": 84,
+      "simulatorId": "vn-t4"
+    },
+    {
+      "id": "u4-c13",
+      "unitId": "U4",
+      "kind": "class",
+      "status": "published",
+      "week": 13,
+      "title": "Clase 13 · Gestión Adaptativa, Kanban y DORA",
+      "subtitle": "Backlog, DoD, WIP, Lead Time, enfoques híbridos y cierre del Tramo 4.",
+      "sourcePdf": "clase13.pdf",
+      "slideCount": 84,
+      "simulatorId": "vn-t4"
+    },
+    {
+      "id": "u4-c14",
+      "unitId": "U4",
+      "kind": "class",
+      "status": "coming_soon",
+      "week": 14,
+      "title": "Clase 14 · IA Aplicada, Cierre y Defensa de Valor",
+      "subtitle": "Espacio reservado hasta la publicación oficial de clase14.pdf.",
+      "sourcePdf": null,
+      "slideCount": null,
+      "simulatorId": "vn-t4"
+    }
+  ],
+  "simulators": [
+    {
+      "id": "vn-t1",
+      "title": "Simulador Tramo 1 · Fundamentos (C1–C3)",
+      "subtitle": "Novela visual de 6 decisiones y 5 escenarios finales sobre valor, principios, ciclos y tailoring.",
+      "coveredClassIds": ["u1-c01", "u1-c02", "u1-c03"],
+      "status": "published",
+      "isPilot": false,
+      "minDepth": 6,
+      "expectedEndings": 5
+    },
+    {
+      "id": "vn-t2",
+      "title": "Simulador Tramo 2 · Definición y Plan (C4–C6)",
+      "subtitle": "Novela visual de 6 decisiones y 5 escenarios finales sobre gobernanza, alcance y ruta crítica.",
+      "coveredClassIds": ["u1-c04", "u2-c05", "u2-c06"],
+      "status": "published",
+      "isPilot": false,
+      "minDepth": 6,
+      "expectedEndings": 5
+    },
+    {
+      "id": "vn-t3",
+      "title": "Simulador Tramo 3 · Riesgo, Ejecución y Contratos (C7, C9, C10)",
+      "subtitle": "Novela visual de 6 decisiones y 5 escenarios finales cruzando el Examen Parcial.",
+      "coveredClassIds": ["u2-c07", "u3-c09", "u3-c10"],
+      "status": "published",
+      "isPilot": false,
+      "minDepth": 6,
+      "expectedEndings": 5
+    },
+    {
+      "id": "vn-t4",
+      "title": "Simulador Tramo 4 · Control, Agilidad y Cierre (C11–C13)",
+      "subtitle": "Novela visual de 6 decisiones y 5 escenarios finales con epílogo extensible a Clase 14.",
+      "coveredClassIds": ["u3-c11", "u3-c12", "u4-c13"],
+      "epilogueId": "vn-t4-epilogue",
+      "status": "published",
+      "isPilot": false,
+      "minDepth": 6,
+      "expectedEndings": 5
+    },
+    {
+      "id": "pilot-vn-preview",
+      "title": "Prólogo Piloto · Go-Live de SaludConecta",
+      "subtitle": "Escenario corto introductorio de 3 decisiones para familiarizarte con el motor.",
+      "coveredClassIds": ["u1-c01"],
+      "status": "published",
+      "isPilot": true,
+      "minDepth": 3,
+      "expectedEndings": 3
+    }
+  ]
+}
